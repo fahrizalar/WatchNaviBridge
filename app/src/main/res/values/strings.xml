@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WatchNavi Bridge</string>
+    <string name="service_name">WatchNavi Maps Listener</string>
+</resources>
